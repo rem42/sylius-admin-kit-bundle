@@ -3,7 +3,7 @@
 ## Requirements
 
 * PHP 8.4+, Symfony 7.4 or 8.0
-* A Sylius Stack admin UI: [`rem42/shadcn-admin-ui`](https://github.com/rem42/shadcn-admin-ui) or
+* A Sylius Stack admin UI: [`sylius/shadcn-admin-ui`](https://github.com/Sylius/ShadcnAdminUi) or
   [`sylius/bootstrap-admin-ui`](https://github.com/Sylius/BootstrapAdminUi) (`sylius/admin-ui` ^0.14), or your own
   theme (see [Themes](themes.md))
 * `symfony/ux-icons` (required by the package, used by the templates)
@@ -43,7 +43,7 @@ rem42_sylius_admin_kit:
         enabled: true
 ```
 
-The theme is auto-detected: `shadcn` when `Rem42ShadcnAdminUiBundle` is loaded, `bootstrap` otherwise. See
+The theme is auto-detected: `shadcn` when `SyliusShadcnAdminUiBundle` is loaded, `bootstrap` otherwise. See
 [Configuration](configuration.md) to force it.
 
 ## shadcn: Tailwind source
@@ -53,7 +53,7 @@ application (adjust the relative path):
 
 ```css
 @import "tailwindcss";
-@import "../../vendor/rem42/shadcn-admin-ui/assets/styles/theme.css";
+@import "../../vendor/sylius/shadcn-admin-ui/assets/styles/theme.css";
 
 @source "../../vendor/rem42/sylius-admin-kit-bundle/templates/shadcn";
 ```

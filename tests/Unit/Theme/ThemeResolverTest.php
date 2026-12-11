@@ -15,7 +15,7 @@ final class ThemeResolverTest extends TestCase
 {
     public function testAutoPicksShadcnWhenItsBundleIsLoaded(): void
     {
-        $theme = ThemeResolver::resolve(null, [], ['Rem42ShadcnAdminUiBundle' => 'Some\Class']);
+        $theme = ThemeResolver::resolve(null, [], ['SyliusShadcnAdminUiBundle' => 'Some\Class']);
 
         self::assertSame('shadcn', $theme->name);
         self::assertSame('@Rem42SyliusAdminKit/shadcn', $theme->templatePrefix);
@@ -31,7 +31,7 @@ final class ThemeResolverTest extends TestCase
 
     public function testBootstrapCanBeForcedWhileShadcnIsLoaded(): void
     {
-        $theme = ThemeResolver::resolve('bootstrap', [], ['Rem42ShadcnAdminUiBundle' => 'Some\Class']);
+        $theme = ThemeResolver::resolve('bootstrap', [], ['SyliusShadcnAdminUiBundle' => 'Some\Class']);
 
         self::assertSame('bootstrap', $theme->name);
     }

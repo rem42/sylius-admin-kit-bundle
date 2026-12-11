@@ -34,7 +34,7 @@ final class EnvironmentFeatureTest extends BundleTestCase
     {
         $container = $this->buildContainer(
             ['environment' => ['enabled' => true]],
-            ['SyliusAdminUiBundle' => true, 'SyliusTwigHooksBundle' => true, 'Rem42ShadcnAdminUiBundle' => true],
+            ['SyliusAdminUiBundle' => true, 'SyliusTwigHooksBundle' => true, 'SyliusShadcnAdminUiBundle' => true],
         );
         $hooks = $this->hooks($container);
 

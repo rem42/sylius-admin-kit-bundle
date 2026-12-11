@@ -3,7 +3,7 @@
 ```yaml
 # config/packages/rem42_sylius_admin_kit.yaml
 rem42_sylius_admin_kit:
-    # Theme whose templates are used. null = auto: "shadcn" if Rem42ShadcnAdminUiBundle is loaded, "bootstrap"
+    # Theme whose templates are used. null = auto: "shadcn" if SyliusShadcnAdminUiBundle is loaded, "bootstrap"
     # otherwise. Values: "shadcn", "bootstrap" or a key of "themes".
     theme: ~
 

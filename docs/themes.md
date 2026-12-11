@@ -6,7 +6,7 @@ A theme is a templates directory. The kit hooks `{prefix}/{feature}/{file}.html.
 
 | Theme | Prefix | Selected when |
 |---|---|---|
-| `shadcn` | `@Rem42SyliusAdminKit/shadcn` | `Rem42ShadcnAdminUiBundle` is loaded (auto) |
+| `shadcn` | `@Rem42SyliusAdminKit/shadcn` | `SyliusShadcnAdminUiBundle` is loaded (auto) |
 | `bootstrap` | `@Rem42SyliusAdminKit/bootstrap` | otherwise (auto) |
 
 Force one with `rem42_sylius_admin_kit.theme`. Both admin UIs use the hook names of `sylius/admin-ui`, so the

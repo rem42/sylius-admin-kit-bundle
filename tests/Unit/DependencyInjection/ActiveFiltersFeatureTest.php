@@ -32,7 +32,7 @@ final class ActiveFiltersFeatureTest extends BundleTestCase
     {
         $container = $this->buildContainer(
             ['active_filters' => ['enabled' => true]],
-            ['SyliusAdminUiBundle' => true, 'SyliusTwigHooksBundle' => true, 'Rem42ShadcnAdminUiBundle' => true],
+            ['SyliusAdminUiBundle' => true, 'SyliusTwigHooksBundle' => true, 'SyliusShadcnAdminUiBundle' => true],
         );
         $hooks = $this->hooks($container);
 

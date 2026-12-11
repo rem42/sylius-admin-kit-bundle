@@ -36,7 +36,7 @@ final class TagsFeatureTest extends BundleTestCase
 
     public function testTheFormThemeFollowsTheShadcnTheme(): void
     {
-        $container = $this->buildContainer(['tags' => ['enabled' => true]], self::BUNDLES + ['Rem42ShadcnAdminUiBundle' => true]);
+        $container = $this->buildContainer(['tags' => ['enabled' => true]], self::BUNDLES + ['SyliusShadcnAdminUiBundle' => true]);
 
         self::assertContains('@Rem42SyliusAdminKit/shadcn/tags/form_theme.html.twig', $this->formThemes($container));
     }

@@ -1,5 +1,5 @@
 {# Quick filter tabs above the grid: one link per value of the enum filter that has a "quick_filter" option. #}
-{% from '@Rem42ShadcnAdminUi/shared/helper/palette.html.twig' import tone %}
+{% from '@SyliusShadcnAdminUi/shared/helper/palette.html.twig' import tone %}
 {% set quick_filter = rem42_admin_kit_quick_filter(hookable_metadata.context.resources.definition|default(null)) %}
 {% if quick_filter %}
     <nav data-admin-kit="quick-filter" aria-label="{{ quick_filter.label }}" class="-mx-4 overflow-x-auto px-4 md:mx-0 md:px-0">

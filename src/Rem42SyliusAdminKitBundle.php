@@ -50,7 +50,7 @@ final class Rem42SyliusAdminKitBundle extends AbstractBundle
 
         $root->scalarNode('theme')
             ->defaultNull()
-            ->info('Theme whose templates are used. null = auto: "shadcn" if Rem42ShadcnAdminUiBundle is loaded, "bootstrap" otherwise.')
+            ->info('Theme whose templates are used. null = auto: "shadcn" if SyliusShadcnAdminUiBundle is loaded, "bootstrap" otherwise.')
         ;
 
         $root->arrayNode('themes')
@@ -158,7 +158,7 @@ final class Rem42SyliusAdminKitBundle extends AbstractBundle
         }
 
         if ($config['active_filters']['enabled']) {
-            $hooks = array_replace_recursive($hooks, $this->activeFiltersHooks($theme->templatePrefix, isset($kernelBundles['Rem42ShadcnAdminUiBundle'])));
+            $hooks = array_replace_recursive($hooks, $this->activeFiltersHooks($theme->templatePrefix, isset($kernelBundles['SyliusShadcnAdminUiBundle'])));
         }
 
         if ($config['environment']['enabled']) {
@@ -234,7 +234,7 @@ final class Rem42SyliusAdminKitBundle extends AbstractBundle
 
     /**
      * The form theme of the tags widget, and its Stimulus controller next to the application ones (identifier
-     * "admin-kit--tags", from its sub-directory), the way rem42/shadcn-admin-ui exposes its controllers.
+     * "admin-kit--tags", from its sub-directory), the way sylius/shadcn-admin-ui exposes its controllers.
      *
      * @param array<string, mixed> $kernelBundles
      */

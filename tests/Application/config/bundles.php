@@ -27,8 +27,8 @@ return [
     // sylius/bootstrap-admin-ui (Tabler)
     Sylius\BootstrapAdminUi\Symfony\SyliusBootstrapAdminUiBundle::class => ['bootstrap' => true],
 
-    // rem42/shadcn-admin-ui
+    // sylius/shadcn-admin-ui
     Symfonycasts\TailwindBundle\SymfonycastsTailwindBundle::class => ['shadcn' => true],
     TalesFromADev\Twig\Extra\Tailwind\Bridge\Symfony\Bundle\TalesFromADevTwigExtraTailwindBundle::class => ['shadcn' => true],
-    Rem42\ShadcnAdminUi\Rem42ShadcnAdminUiBundle::class => ['shadcn' => true],
+    Sylius\ShadcnAdminUi\Symfony\SyliusShadcnAdminUiBundle::class => ['shadcn' => true],
 ];

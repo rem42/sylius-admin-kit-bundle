@@ -13,7 +13,7 @@ use Symfony\Component\Routing\Loader\Configurator\RoutingConfigurator;
 /**
  * Demo application of the bundle, served once per theme (see docker-compose.yml), admin / admin:
  * - bootstrap (sylius/bootstrap-admin-ui): http://localhost:8080/admin
- * - shadcn (rem42/shadcn-admin-ui): http://localhost:8080/shadcn/admin
+ * - shadcn (sylius/shadcn-admin-ui): http://localhost:8080/shadcn/admin
  *
  * Each theme gets its own container: bundles flagged with its name in config/bundles.php, configuration of
  * config/packages/{theme}/ and templates of templates/themes/{theme}/, which take precedence over templates/.

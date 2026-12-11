@@ -1,7 +1,7 @@
 # Sylius Admin Kit
 
 Opt-in admin features for [Sylius Stack](https://stack.sylius.com) admin UIs, themed for
-[`rem42/shadcn-admin-ui`](https://github.com/rem42/shadcn-admin-ui) (Tailwind) and
+[`sylius/shadcn-admin-ui`](https://github.com/Sylius/ShadcnAdminUi) (Tailwind) and
 [`sylius/bootstrap-admin-ui`](https://github.com/Sylius/BootstrapAdminUi) (Tabler).
 
 | Feature | What it does |
@@ -44,7 +44,7 @@ rem42_sylius_admin_kit:
         enabled: true
 ```
 
-The theme is detected (`shadcn` when `Rem42ShadcnAdminUiBundle` is loaded, `bootstrap` otherwise) and can be forced
+The theme is detected (`shadcn` when `SyliusShadcnAdminUiBundle` is loaded, `bootstrap` otherwise) and can be forced
 or replaced by your own, see [Themes](docs/themes.md). With the shadcn theme, add one line to your Tailwind CSS,
 see [Installation](docs/installation.md).
 

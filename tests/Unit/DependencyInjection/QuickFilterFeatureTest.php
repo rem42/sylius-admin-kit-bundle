@@ -32,7 +32,7 @@ final class QuickFilterFeatureTest extends BundleTestCase
     {
         $container = $this->buildContainer(
             ['quick_filter' => ['enabled' => true]],
-            ['SyliusAdminUiBundle' => true, 'SyliusTwigHooksBundle' => true, 'Rem42ShadcnAdminUiBundle' => true],
+            ['SyliusAdminUiBundle' => true, 'SyliusTwigHooksBundle' => true, 'SyliusShadcnAdminUiBundle' => true],
         );
 
         self::assertSame('@Rem42SyliusAdminKit/shadcn/quick_filter/tabs.html.twig', $this->hookable($container)['template'] ?? null);

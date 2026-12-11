@@ -17,7 +17,7 @@ final class ThemeResolver
      */
     public static function resolve(?string $theme, array $customThemes, array $kernelBundles): ResolvedTheme
     {
-        $theme ??= \array_key_exists('Rem42ShadcnAdminUiBundle', $kernelBundles) ? 'shadcn' : 'bootstrap';
+        $theme ??= \array_key_exists('SyliusShadcnAdminUiBundle', $kernelBundles) ? 'shadcn' : 'bootstrap';
 
         foreach (array_keys($customThemes) as $name) {
             if (isset(self::BUILTIN[$name])) {
